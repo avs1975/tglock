@@ -1,0 +1,8 @@
+/target
+/dist
+/dist-ui
+/node_modules
+/gen
+/tools
+*.zip
+.claude/
